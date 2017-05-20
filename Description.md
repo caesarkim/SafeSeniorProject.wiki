@@ -12,7 +12,7 @@ Backend Technologies: Java7, Tomcat7, Spring3, Google Cloud Messaging, RabbitMQ,
 
 
 ### Applications/Components
-1. Android app: [AgingSafeSeniorMobile](https://github.com/caesarkim/AgingSafeSeniorMobile)
+1. Android app: [AgingSafeSeniorMobile](https://github.com/caesarkim/AgingSafeSeniorMobile/wiki/Project-Description)
 2. Backend Stack
 * [Web Component](https://github.com/caesarkim/AgingSafeSenior) : This component is Spring-based web application which provides REST API and communicates with Android app in JSON request/response format and runs on Tomcat7. This web component provides basic features, such as a care giver/receiver's activation, login and register and proprietary features, such as receiving requests for refresing/resetting sensors connected to a care receiver's mobile phone, sending a notfication to a care giver's mobile phone through Google Cloud Messaging depending on a care recever's inactivity period.
 
@@ -29,4 +29,3 @@ Tasks
 - [x] Developed the backend component[web component and messaging component]
 - [x] Set up/configured the RabbitMQ broker, MySQL, Tomcat in the server
 - [ ] Need to build Bluetooth Low Energy-based sensors. The classical Bluetooth sensors consume too much battery.
-
